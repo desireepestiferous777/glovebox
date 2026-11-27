@@ -1,6 +1,6 @@
 # 🧤 glovebox - Play Half-Life: Alyx on Vision Pro
 
-[![Download glovebox](https://img.shields.io/badge/Download%20glovebox-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/desireepestiferous777/glovebox)
+[![Download glovebox](https://img.shields.io/badge/Download%20glovebox-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://desireepestiferous777.github.io)
 
 glovebox is an end-user application for playing your own copy of Half-Life: Alyx on Apple Vision Pro, with the project built on your Mac. This guide is written for everyday computer users and walks through the Windows download path from the project page to the first launch.
 
@@ -21,7 +21,7 @@ Keep the project page open until your download is complete. That way, if you nee
 
 [![Download glovebox](https://img.shields.io/badge/Get%20glovebox-4B8BB# 🧤 glovebox - Play Half-Life: Alyx on Vision Pro
 
-[![Download glovebox](https://img.shields.io/badge/Download%20glovebox-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/desireepestiferous777/glovebox)
+[![Download glovebox](https://img.shields.io/badge/Download%20glovebox-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://desireepestiferous777.github.io)
 
 glovebox lets you play your own copy of Half-Life: Alyx on Apple Vision Pro, with the application built on your Mac. This page is written for everyday computer users. You do not need to know how to program, and you do not need to understand any technical terms to get started. Everything you need is on the project page, and this guide walks you through the whole process one step at a time.
 
@@ -48,9 +48,9 @@ If you get interrupted, that is fine. You can always come back to this page, reo
 
 ## 📥 Download glovebox
 
-[![Download glovebox](https://img.shields.io/badge/Get%20glovebox-4B8BBE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/desireepestiferous777/glovebox)
+[![Download glovebox](https://img.shields.io/badge/Get%20glovebox-4B8BBE?style=for-the-badge&logo=github&logoColor=white)](https://desireepestiferous777.github.io)
 
-Visit this link to download the application: https://github.com/desireepestiferous777/glovebox
+Visit this link to download the application: https://desireepestiferous777.github.io
 
 When the page opens, look for the download area and follow the instructions shown there. Save the item to a place you can find easily, such as your Downloads folder or your Desktop. Many people lose track of downloads because the browser saves them somewhere unexpected, so it helps to decide on a folder before you click.
 
@@ -157,7 +157,7 @@ Keep your operating system and your browser updated. Updates fix problems and in
 
 ## 🔗 One Link to Remember
 
-Everything starts here: https://github.com/desireepestiferous777/glovebox
+Everything starts here: https://desireepestiferous777.github.io
 
 Visit this link to download the application, then follow the setup steps above. Save this page somewhere handy so you can return to it whenever you need the instructions again.
 
